@@ -2,6 +2,9 @@ defmodule Absinthe.Schema do
   alias Absinthe.Type
   alias __MODULE__
 
+  # Hack to force compilation of Absinthe.Schema.Compiled before Absinthe.Schema
+  require Absinthe.Schema.Compiled
+
   @type t :: module
 
   @moduledoc """
